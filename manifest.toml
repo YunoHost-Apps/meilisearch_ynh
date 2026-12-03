@@ -7,7 +7,7 @@ name = "MeiliSearch"
 description.en = "Lightning Fast, Ultra Relevant, and Typo-Tolerant Search Engine"
 description.fr = "Moteur de recherche rapide, ultra-performant et tolérant aux fautes de frappe"
 
-version = "1.57.0~ynh1"
+version = "1.59.0~ynh1"
 
 maintainers = [ ]
 
@@ -44,10 +44,10 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/meilisearch/meilisearch/releases/download/v1.57.0/meilisearch-linux-amd64"
-    amd64.sha256 = "cc5c8825d6effd5295c534fd2fb92f14410eb9a14a88a012805cb239f2dc7969"
-    arm64.url = "https://github.com/meilisearch/meilisearch/releases/download/v1.57.0/meilisearch-linux-aarch64"
-    arm64.sha256 = "0e670a95eda37bf53afb04d495d8647a1a68708b1688f31ac89cbf5851152779"
+    amd64.url = "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-linux-amd64"
+    amd64.sha256 = "12c6169aea785dca2b3d8ae75299e05a840c45cf385b5615e974c33da5f63e8b"
+    arm64.url = "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-linux-aarch64"
+    arm64.sha256 = "657841931d4b6d944e74010eab586e9f3ef59398d1e001665aaf95e68f599e30"
     rename = "meilisearch"
     in_subdir = false
     extract = false
